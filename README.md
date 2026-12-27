@@ -1,6 +1,10 @@
-Hybrid-QNLP-Financial-Sentiment-Benchmark
+Parameter-Efficient Financial Sentiment Analysis Using Hybrid Quantum-Classical NLP
 
-Parameter-Efficient Financial Sentiment Analysis using Hybrid Quantum-Classical NLP (lambeq, PennyLane, and PyTorch) on the real-world Financial PhraseBank dataset.
+
+
+
+
+
 Overview
 
 Large-scale classical Natural Language Processing (NLP) models require substantial memory and computational power due to dense parameterization. This repository presents a Hybrid Quantum-Classical NLP (QNLP) pipeline that maps grammatical structures of real-world financial headlines into Parameterized Quantum Circuits (PQCs) using the DisCoCat (Distributional Compositional Categorical) framework.
@@ -59,4 +63,4 @@ Author
 
 Muskan Verma
 B.Tech Undergraduate Researcher (AI & Machine Learning)
-GitHub: github.com/75muskan | Email: muskan.verma.v25@gmail.com
+GitHub: github.com/35muskan | Email: muskan.verma.v35@gmail.com
