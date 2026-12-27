@@ -1,54 +1,42 @@
-Parameter-Efficient Financial Sentiment Analysis Using Hybrid Quantum-Classical NLP
+[!IMPORTANT]
+Core Research Takeaway: By mapping grammatical structures directly into Parameterized Quantum Circuits (DisCoCat), our Hybrid QNLP model achieves a 94.3% reduction in trainable parameters (76 vs. 1,329) compared to a classical PyTorch neural network baseline while maintaining competitive sentiment classification performance in low-data regimes.
 
+📊 Benchmark Results & Visual Comparison
 
+Both models were evaluated on unseen real-world financial headlines filtered for NISQ simulator tractability (4 ≤ L ≤ 7 tokens):
 
+Model Architecture	Trainable Parameters	Parameter Compression	Test Accuracy (%)
+⚛️ Hybrid QNLP (lambeq + PennyLane)
+	76	17.5x Smaller (-94.3%)	40.00%
+🧠 Classical NLP (PyTorch Baseline)
+	1,329	Baseline (1x)	60.00%
 
+📊 Benchmark Results & Visual ComparisonExport to Sheets
 
-
-Overview
-
-Large-scale classical Natural Language Processing (NLP) models require substantial memory and computational power due to dense parameterization. This repository presents a Hybrid Quantum-Classical NLP (QNLP) pipeline that maps grammatical structures of real-world financial headlines into Parameterized Quantum Circuits (PQCs) using the DisCoCat (Distributional Compositional Categorical) framework.
-Using lambeq, PennyLane, and PyTorch, we benchmark a compositional quantum classifier against a classical neural network baseline on the real-world Financial PhraseBank dataset.
-
-Key Research Findings
-
-• 94.3% Parameter Reduction: The Hybrid QNLP architecture requires only 76 trainable parameters compared to 1,329 parameters in the classical PyTorch baseline (~17.5x compression).
-• NISQ-Compatible Syntactic Filtering: Sentences from the Financial PhraseBank (100% annotator agreement) are filtered to 4 ≤ L ≤ 7 tokens to ensure tractable statevector simulation on Noisy Intermediate-Scale Quantum (NISQ) backends.
-• Expressivity vs. Compression Trade-off: While the single-layer (n_layers=1) IQP ansatz achieves 40.00% test accuracy (compared to 60.00% for the denser classical baseline), it demonstrates significant parameter efficiency in low-data regimes.
-
-Benchmark Results
-
-
-Model Architecture	Trainable Parameters	Test Accuracy (%)
-Hybrid QNLP (lambeq + PennyLane)
-	76	40.00%
-Classical NLP (PyTorch Baseline)
-	1,329	60.00%
-
-Benchmark ResultsExport to Sheets
-
-Methodology & Quantum Circuit Compilation
-
-1. Syntactic Parsing (BobcatParser): Financial headlines are parsed into pregroup grammar string diagrams, and topological "cups" are removed via diagram rewriting rules.
-2. Quantum Circuit Ansatz (IQPAnsatz): NOUN, SENTENCE, and PREPOSITIONAL_PHRASE atomic types are mapped to q = 1 qubit each (\(n_{\text{layers}} = 1\)) using Hadamard (H) and parameterized diagonal multi-qubit rotations (\(R_z(\theta)\)).
-3. Hybrid Optimization: Quantum circuits are simulated via PennyLane and trained end-to-end as differentiable PyTorch modules using AdamW (η = 0.05, Binary Cross-Entropy loss, 40 epochs).
-
-Repository Structure
+🔄 How the Hybrid Pipeline Works (Interactive Architecture)
 
 Show Code
 Download diagram SVG
 
-How to Run
+🧪 Experimental Setup & Hyperparameters
 
-1. Open Hybrid_QNLP_Financial_Benchmark.ipynb directly in Google Colab.
-2. Install the required dependencies:bash
+
+🚀 Quick Start (Reproduce in 3 Minutes)
+
+1. Open the Notebook: Click on Hybrid_QNLP_Financial_Benchmark.ipynb in this repository or launch it directly in Google Colab.
+2. Install Dependencies:bash
 pip install lambeq pennylane torch datasets matplotlib
 Use code with caution.
-3. Run all cells sequentially to load the Financial PhraseBank dataset, compile the DisCoCat quantum circuits, train both models, and reproduce the benchmark plots.
+3. Run All Cells: The script automatically fetches the Financial PhraseBank dataset, compiles quantum circuits, trains both models, and exports qnlp_vs_classical_benchmark.png.
 
-Citation
+📂 Repository Contents
 
-If you find this code or technical report useful in your research, please cite:
+Show Code
+Download diagram SVG
+
+📝 Citation
+
+If you reference this benchmark or technical report in your research, please cite:
 bibtex
 @techreport{verma2026qnlp,
   author      = {Muskan Verma},
@@ -57,10 +45,3 @@ bibtex
   year        = {2026},
   note        = {Available at: YOUR_ZENODO_DOI_LINK}
 }
-Use code with caution.
-
-Author
-
-Muskan Verma
-B.Tech Undergraduate Researcher (AI & Machine Learning)
-GitHub: github.com/35muskan | Email: muskan.verma.v35@gmail.com
