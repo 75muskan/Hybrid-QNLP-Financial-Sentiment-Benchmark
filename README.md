@@ -113,4 +113,4 @@ If you reference this benchmark or technical report in your research, please cit
 
 **Muskan Verma**  
 B.Tech Undergraduate Researcher (AI & Machine Learning)  
-🔗 **GitHub:** [github.com/75muskan](https://github.com/75muskan) | 📧 **Email:** muskan.verma.v35@gmail.com
+🔗 **GitHub:** [github.com/75muskan](https://github.com/75muskan) | 📧 **Email:** muskan.verma.v25@gmail.com
