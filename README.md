@@ -103,7 +103,7 @@ If you reference this benchmark or technical report in your research, please cit
   title       = {Parameter-Efficient Financial Sentiment Analysis Using Hybrid Quantum-Classical Natural Language Processing},
   institution = {Department of Artificial Intelligence and Machine Learning},
   year        = {2026},
-  note        = {Available at: YOUR_ZENODO_DOI_LINK}
+  note        = {Available at: https://doi.org/10.5281/zenodo.25702612}
 }
 ```
 
