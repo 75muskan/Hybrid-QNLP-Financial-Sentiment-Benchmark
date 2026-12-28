@@ -4,7 +4,7 @@
 [![lambeq](https://shields.io)](https://github.io)
 [![PennyLane](https://shields.io)](https://pennylane.ai)
 [![PyTorch](https://shields.io)](https://pytorch.org)
-[![Technical Report](https://shields.io)](YOUR_ZENODO_DOI_LINK)
+[![Technical Report](https://shields.io)](https://doi.org/10.5281/zenodo.25702612)
 
 > [!IMPORTANT]
 > **Core Research Takeaway:** By mapping grammatical structures directly into Parameterized Quantum Circuits (DisCoCat), our Hybrid QNLP model achieves a **94.3% reduction in trainable parameters (76 vs. 1,329)** compared to a classical PyTorch neural network baseline while maintaining competitive sentiment classification performance in low-data regimes.
